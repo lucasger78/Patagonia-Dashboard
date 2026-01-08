@@ -122,11 +122,6 @@ export default function App() {
         />
         <div className="d-flex align-items-center justify-content-center bg-primary bg-gradient" style={{width: '100vw', height: '100vh', margin: 0, padding: 0}}>
           <div className="text-center text-white">
-          <img 
-              src="turnos-dashboard\Diseño sin título.jpg" 
-              alt="Centro Médico Patagonia" 
-              style={{width: '200px', marginBottom: '20px'}}
-            />
             <h1 className="display-1 fw-bold mb-4">Centro Médico Patagonia</h1>
             <p className="lead mb-5">Sistema de Gestión</p>
             <div className="d-flex gap-3 justify-content-center">
